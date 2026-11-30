@@ -13,7 +13,7 @@
             color: #f8fafc;
         }
         .glass-card {
-            background: rgba(30, 41, 59, 0.7);
+            background: rgba(30, 41, 59, 0.75);
             backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
@@ -65,7 +65,7 @@
                         <span>เติมเงิน</span>
                     </button>
 
-                    <!-- Auth Section (Guest vs Logged In) -->
+                    <!-- Auth Section (Guest) -->
                     <div id="guest-nav-group" class="flex items-center gap-1.5 sm:gap-2 shrink-0">
                         <button type="button" onclick="openAuthModal('login')" class="px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition">
                             เข้าสู่ระบบ
@@ -75,6 +75,7 @@
                         </button>
                     </div>
 
+                    <!-- Auth Section (Logged In) -->
                     <div id="user-nav-group" class="hidden items-center gap-1.5 sm:gap-2 shrink-0">
                         <div class="px-2.5 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-bold flex items-center gap-1">
                             <span>฿</span>
@@ -96,7 +97,7 @@
                     <!-- Admin Button -->
                     <button type="button" onclick="handleAdminNavClick()" id="nav-admin-btn" class="px-2.5 sm:px-3 py-2 rounded-lg text-xs sm:text-sm font-medium bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 transition flex items-center gap-1.5 shrink-0">
                         <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-                        <span class="hidden sm:inline">หลังบ้าน</span>
+                        <span>หลังบ้าน</span>
                     </button>
                 </div>
             </div>
@@ -144,4 +145,4 @@
                             <h3 class="text-lg font-bold text-white mb-3">ยังไม่ได้เข้าสู่ระบบ</h3>
                             <p class="text-xs text-slate-400 mb-4">กรุณาเข้าสู่ระบบหรือสมัครสมาชิกเพื่อสะสมยอดเงินและสั่งซื้อสินค้า</p>
                             <div class="grid grid-cols-2 gap-2">
-                                  
+                                
